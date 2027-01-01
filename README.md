@@ -63,4 +63,24 @@ To retrain models, delete the `.pkl` files inside `models/` and restart.
 - `utils/auth.py`: login and access helpers
 
 ## Preview:
-<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 30 PM (2)" src="https://github.com/user-attachments/assets/fc6ce09a-74a3-4248-9254-8a1e558de7eb" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 30 PM (3)" src="https://github.com/user-attachments/assets/096e479e-e684-4a80-b268-29a1bcae4265" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 30 PM (2)" src="https://github.com/user-attachments/assets/2ffd5bc0-54e3-43ba-907e-2edf374a8c08" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 30 PM (1)" src="https://github.com/user-attachments/assets/efbcb7b7-c6cc-4bca-9aac-85279d4a4177" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 30 PM" src="https://github.com/user-attachments/assets/6a702aa8-6ebe-4b92-89e1-88870b0c0b55" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 29 PM (2)" src="https://github.com/user-attachments/assets/a551801d-effd-4a89-9ff7-9d5506ce0c96" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 29 PM (1)" src="https://github.com/user-attachments/assets/e32f4931-177b-46e4-ad21-7c68dc35c0f2" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 28 PM" src="https://github.com/user-attachments/assets/d626ee5a-cb9c-4e65-9c98-5862191163e0" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 27 PM (2)" src="https://github.com/user-attachments/assets/25b978a1-f4b4-483e-99fb-3027a26855d9" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 27 PM (1)" src="https://github.com/user-attachments/assets/15842bb5-d834-4dac-9590-ea38bdb7b789" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 27 PM" src="https://github.com/user-attachments/assets/83edc7a0-0580-4412-aafb-fc3e2fa31cb1" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 25 PM" src="https://github.com/user-attachments/assets/15b2f4fa-aa24-4e76-9096-fab8cfb207a2" />
