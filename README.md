@@ -61,3 +61,6 @@ To retrain models, delete the `.pkl` files inside `models/` and restart.
 - `database/db.py`: schema, seed data and database operations
 - `ml/`: dataset generation, training and prediction
 - `utils/auth.py`: login and access helpers
+
+## Preview:
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-25 at 10 28 30 PM (2)" src="https://github.com/user-attachments/assets/fc6ce09a-74a3-4248-9254-8a1e558de7eb" />
